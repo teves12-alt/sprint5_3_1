@@ -12,7 +12,7 @@
 
 ## Установка и запуск
 
-1. Установите зависимости: `pip install selenium`.
+1. Установите зависимости: `pip install pytest`.
 2. Скачайте ChromeDriver и GeckoDriver (для Firefox) и добавьте их в PATH.
 3. Запустите тесты: `python -m unittest discover -s tests`.
 =======
@@ -28,7 +28,7 @@
 
 ## Установка и запуск
 
-1. Установите зависимости: `pip install selenium`.
+1. Установите зависимости: `pip install pytest`.
 2. Скачайте ChromeDriver и GeckoDriver (для Firefox) и добавьте их в PATH.
 3. Запустите тесты: `python -m unittest discover -s tests`.
 >>>>>>> a72c39bf9a8019fe383cc18bd0eaae4efa86f45e
